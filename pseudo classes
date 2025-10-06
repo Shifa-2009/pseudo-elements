@@ -1,0 +1,107 @@
+<html>
+
+<head>
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+            color: rgb(0, 0, 0);
+        }
+
+        #grad1   
+        {height: 1000px;
+        background-color: red; 
+        background-image: linear-gradient(to top, red ,orange, yellow
+        );
+        }
+
+        h1 {
+            color: #000000;
+        }
+        /* Attribute selector */
+
+        a {
+            color: blueviolet;
+           text-decoration: none;
+        }
+
+        a:hover {
+            color:#007BFF
+        }
+        /*child selector*/
+
+        ul > li {
+            font-weight: bold;
+        }
+     /* Sibling selector */
+        h1+p {
+            background-color: lightpink;
+            padding: 10px;
+            border-radius: 5px;
+        }
+        /* :hover Pseudo-class */
+        ul li:hover {
+            color: rgb(12, 170, 170);
+        }
+
+        /* :nth-child Pseudo-class */
+        ul li:nth-child(3) {
+            background-color: darkorange;
+        }
+
+        /* : none(selector) Pseudo-class */
+        p:not(:first-of-type) {
+            text-decoration: underline ;
+        }
+
+        /* ::before Pseudo-element */
+        ul li::before {
+            content: "🍽️ ";
+        }
+
+        /* ::after Pseudo-element */
+        ul li::after {
+            content: " ✔️";
+        }
+
+        /*::first-letter Pseudo-element */
+        p::first-letter {
+            font-size: 200%;
+            color: darkred;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+       <div id="grad1" style="text-align:center;margin:auto;color: #888888;font-size:40px;font-weight: bold">
+        
+    
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>menu</li>
+        <li>Contact</li>
+
+    </ul>
+    
+    <p>We in Lazzat e pak are really proud to sell pakistani dishes
+    We have been in business for 5 years now.
+    </p>
+
+    <p>We are very happy to serve you,
+    We have a variety of dishes to offer you,
+    We have a variety of drinks to offer you,
+    We have a variety of desserts to offer you.</p>
+    <ul>
+
+   <li><a href="#">Click here to order</a></li>
+   <li><a href="#">Click here to contact us</a></li>
+   <li><a href="#">Click here to see our menu</a></li>
+    </ul>
+</div> 
+</body>
+</html>
